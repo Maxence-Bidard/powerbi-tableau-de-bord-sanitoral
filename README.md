@@ -5,6 +5,8 @@ Tableau de bord dynamique pour suivre l'avancement de 104 projets (coûts, déla
 **Outils :** Power BI Desktop · Power Query · DAX · modélisation des données
 **Contexte :** projet du parcours Data Analyst d'OpenClassrooms (septembre 2026). Sanitoral est une entreprise fictive.
 
+![Page Portefeuille du tableau de bord](captures/1-portefeuille.png)
+
 ---
 
 ## Le besoin
@@ -54,7 +56,15 @@ J'ai vérifié chaque mesure contre des valeurs calculées à part avant de cons
 6. **Détail projet** : la chronologie des phases d'un projet
 7. **Mise à jour** : le PSC, le modèle de données et la procédure pour actualiser le rapport
 
-Les filtres (région, pays, type de projet, période) sont synchronisés entre les pages, et chaque visuel a des info-bulles.
+Les filtres (région, pays, type de projet, période) sont synchronisés entre les pages, et chaque visuel a des info-bulles. En bas de chaque page, un message clé résume ce qu'il faut retenir.
+
+### Aperçu
+
+| | |
+|---|---|
+| ![Vue géographique](captures/2-geographie.png) | ![Analyse par phase](captures/3-analyse-par-phase.png) |
+| ![Analyse des durées](captures/4-analyse-des-durees.png) | ![Analyse des livrables](captures/5-analyse-des-livrables.png) |
+| ![Détail projet](captures/6-detail-projet.png) | |
 
 ## Ce que montrent les données
 
@@ -65,6 +75,10 @@ Les filtres (région, pays, type de projet, période) sont synchronisés entre l
 | Livrables | 8 735 | 7 819 | **−10,5 %** |
 
 Sanitoral livre **moins, plus vite et plus cher** que prévu. Le problème vient de la planification, pas de l'exécution : 466 phases sur 520 sont en alerte.
+
+- **Coûts** : la région Europe centrale et orientale, Moyen-Orient et Afrique porte 274 phases sur 520 et dérive de +9,1 %. L'Asie-Pacifique est la seule région sous son budget (−10,6 %).
+- **Durées** : elles ne dérapent pas, elles sont mal estimées. 233 phases finissent en avance et 159 en retard : seules 128 phases sur 520 respectent leur durée prévue, à 15 % près.
+- **Livrables** : 378 phases sur 520 livrent moins que prévu (taux de livraison de 89,5 %), surtout sur les projets IT (−12,9 % contre −6,9 % pour le Marketing).
 
 ### Axe stratégique proposé
 
@@ -81,3 +95,4 @@ Sur les projets IT, le budget est mal réparti entre deux phases :
 | `tableau-de-bord-sanitoral.pbix` | Le tableau de bord (à ouvrir avec Power BI Desktop, gratuit) |
 | `product-strategy-canvas.docx` | Le Product Strategy Canvas et les user stories |
 | `donnees/` | Les données sources et leur dictionnaire |
+| `captures/` | Les captures des pages du rapport |
